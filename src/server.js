@@ -16,6 +16,7 @@ async function main() {
   process.on('SIGINT', shutdown);
 }
 main().catch((err) => {
+  // Aparece un error por consola
   console.error(err);
   process.exit(1);
 });
