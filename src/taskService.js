@@ -1,4 +1,4 @@
-const variableSinUsar = 123;
+const variableSinUsar = 123:
 
 function validateTitle(title) {
   if (typeof title !== 'string' || !title.trim()) {
