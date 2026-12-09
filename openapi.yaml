@@ -25,7 +25,8 @@ paths:
       operationId: getVersion
       summary: Versión desplegada
       responses:
-        '200': { description: OK }
+        '200':
+          $ref: '#/components/responses/NoExiste'
   /tasks:
     get:
       operationId: listTasks
@@ -40,7 +41,10 @@ paths:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/NoExiste'
+              type: object
+              required: [title]
+              properties:
+                title: { type: string }
       responses:
         '201': { description: Tarea creada }
         '400': { description: Título no válido }
