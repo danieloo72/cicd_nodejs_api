@@ -25,7 +25,8 @@ paths:
       operationId: getVersion
       summary: Versión desplegada
       responses:
-        '200': { description: OK }
+        '200':
+          $ref: '#/components/responses/NoExiste'
   /tasks:
     get:
       operationId: listTasks
